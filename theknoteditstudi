@@ -1,0 +1,236 @@
+theknoteditstudio.github.io
+├── index.html
+├── style.css
+├── images/
+│   ├── hero.jpg
+│   ├── film1.jpg
+│   ├── film2.jpg
+│   └── film3.jpg
+└── videos/
+    └── showreel.mp4 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Knot Edit Studio | Wedding Films & Reels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<meta name="description" content="The Knot Edit Studio – cinematic wedding video & Instagram reel editing studio in India. Turning wedding moments into timeless stories.">
+<meta name="keywords" content="wedding video editing, wedding reels editor, cinematic wedding films, indian wedding editor">
+<meta name="author" content="The Knot Edit Studio">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="videos/showreel.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <h1>Cinematic Wedding Stories</h1>
+    <p>Turning moments into timeless memories</p>
+    <a href="#contact" class="btn">Book Your Date</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>About The Knot Edit Studio</h2>
+  <p>
+    We are a creative wedding video and reel editing studio crafting cinematic
+    wedding films and scroll-stopping Instagram reels. Every edit is emotion-driven,
+    modern, and timeless.
+  </p>
+</section>
+
+<!-- FILMS -->
+<section class="portfolio">
+  <h2>Featured Wedding Films</h2>
+  <div class="grid">
+    <div class="card"><img src="images/film1.jpg"><span>Wedding Film</span></div>
+    <div class="card"><img src="images/film2.jpg"><span>Wedding Highlights</span></div>
+    <div class="card"><img src="images/film3.jpg"><span>Teaser Film</span></div>
+  </div>
+</section>
+
+<!-- REELS -->
+<section class="reels">
+  <h2>Instagram Reels Editing</h2>
+  <p>
+    High-engagement cinematic reels designed for Instagram,
+    crafted to capture emotion and go viral.
+  </p>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why">
+  <h2>Why Choose Us</h2>
+  <ul>
+    <li>🎬 Cinematic storytelling</li>
+    <li>📱 Social-media-first edits</li>
+    <li>❤️ Emotion-driven films</li>
+    <li>⚡ Fast & professional delivery</li>
+  </ul>
+</section>
+
+<!-- CTA -->
+<section class="contact" id="contact">
+  <h2>Let’s Create Your Wedding Story</h2>
+  <a href="https://wa.me/91XXXXXXXXXX" class="btn">WhatsApp</a>
+  <a href="https://instagram.com/theknoteditstudio" class="btn outline">Instagram</a>
+</section>
+
+<footer>
+  <p>© 2026 The Knot Edit Studio | Wedding Films & Reels</p>
+</footer>
+
+</body>
+</html>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0b0b0b;
+  color:#fff;
+  line-height:1.6;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+}
+
+.hero video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.hero-content{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:1.1rem;
+  opacity:.9;
+}
+
+/* BUTTONS */
+.btn{
+  margin-top:20px;
+  padding:12px 28px;
+  background:#d4af37;
+  color:#000;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:600;
+}
+
+.btn.outline{
+  background:transparent;
+  border:2px solid #d4af37;
+  color:#d4af37;
+}
+
+/* SECTIONS */
+section{
+  padding:70px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:25px;
+  font-size:2rem;
+}
+
+/* ABOUT */
+.about p{
+  text-align:center;
+  max-width:800px;
+  margin:auto;
+  opacity:.85;
+}
+
+/* PORTFOLIO */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+}
+
+.card img{
+  width:100%;
+  display:block;
+  transition:.4s;
+}
+
+.card span{
+  position:absolute;
+  bottom:15px;
+  left:15px;
+  background:rgba(0,0,0,.6);
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:.9rem;
+}
+
+.card:hover img{
+  transform:scale(1.08);
+}
+
+/* WHY */
+.why ul{
+  list-style:none;
+  max-width:600px;
+  margin:auto;
+}
+
+.why li{
+  padding:10px 0;
+  font-size:1.05rem;
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+  background:#000;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#000;
+  font-size:.85rem;
+  opacity:.7;
+}
